@@ -180,3 +180,15 @@ section:nth-of-type(even) .etapa { background: var(--fondo); }
   .destacado { grid-template-columns: 1fr; padding: 20px; gap: 24px; }
   .foto-equipo { max-width: 340px; margin: 0 auto; }
 }
+
+/* ===== Insignias de certificaciones ===== */
+img.insignia { flex: 0 0 92px; width: 92px; height: 92px; padding: 8px; border-radius: 14px; background: #FFFFFF; border: 1px solid var(--borde); object-fit: contain; }
+
+/* ===== Sección CV ===== */
+.cv-card { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; max-width: 860px; background: var(--fondo); border: 1px solid var(--borde); border-left: 5px solid var(--dorado); border-radius: 10px; padding: 26px 28px; }
+.cv-icono { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 50%; display: grid; place-items: center; background: var(--principal); color: var(--superficie); font-family: var(--titulos); font-size: 1.5rem; font-weight: 700; box-shadow: 0 0 0 2px var(--dorado); border: 4px solid var(--fondo); }
+.cv-texto { flex: 1 1 280px; display: grid; gap: 6px; min-width: 0; }
+.cv-texto h3 { font-size: 1.2rem; }
+.cv-nota { font-size: .88rem; color: var(--suave); }
+.cv-botones { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 760px) { .cv-card { padding: 22px 20px; } .cv-botones { width: 100%; } }
